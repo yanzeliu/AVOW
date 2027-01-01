@@ -1,0 +1,290 @@
+unit,original_line,disposition,feature,replacement,verification
+Go,273,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+TitleScreen,326,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+QuerySaveChanged,353,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+SetUpButtons,366,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+HideButtons,383,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+SetUpMenus,391,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+Test,438,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+Null,441,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+ClearMenus,443,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowRVals,449,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowSolder,464,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowLRVals,479,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowVolts,494,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowAmps,509,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowWatts,524,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowV,539,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowC,556,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ChangeType,573,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetResType,592,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetSourceType,610,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+EnsureFileNamePostfix,621,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+NewCircuit,641,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+LoadCircuit,651,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+SaveCircuit,673,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+RedrawScreen,688,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+NameResistors,698,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetUpCircuit,719,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetUpAVOW,748,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetUpHints,768,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+WriteCircuit,771,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+ReadCircuit,791,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+WriteResistor,814,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+WriteJoin,830,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+ReadResistor,842,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+ReadJoin,869,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+Exchange,886,replaced runtime operation,native data utilities,"Python lists, dictionaries, sets, sorting; backend/domain.py",tests/test_domain.py
+ResetResistor,891,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetUpScreen,900,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ClearCircuitArea,909,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ClearAVOWArea,924,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawCircuit,932,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawResistor,950,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawResistor2,961,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawResSolder,1016,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawResSolder1,1027,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAllSolder,1042,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+SetResistorValue,1050,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetResistorValue2,1067,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DrawResistorValues,1082,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawResistorValue,1090,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawResistorValue2,1097,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+FindResistorValue,1115,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+EditResistorValue,1123,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DrawJoin,1147,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawJoinVector,1152,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawSource,1156,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawSource2,1161,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+FindResistor,1177,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+ProcessMouseDownInCircuitArea,1196,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+ProcessMouseDownInAVOWArea,1261,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+Play,1317,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+CheckSelectedJoin,1333,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DragLink,1344,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SelectJoin,1394,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DeSelectJoin,1403,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SelectRes,1408,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DeSelectRes,1419,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindJoin,1424,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+ExistsJoin,1450,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindEmptyPoint,1460,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+AddPoint,1468,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DeletePoint,1504,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+GetResEnd,1508,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+EqualNets,1514,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+EmptyNet,1523,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+CopyNet,1527,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+AddNetNoDup,1534,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+JoinNets,1544,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+PropogateNets,1552,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+PropogateChange,1561,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+InitNet,1572,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+BreakNet,1578,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ReduceNet,1623,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+InNet,1638,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ResInNet,1648,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ShortingNets,1658,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+OKToJoin,1667,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+AddJoin,1677,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SwapNetRefs,1709,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DeleteJoin,1734,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+RebuildNet,1765,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+TestNet,1780,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+CollectResistorJoins,1794,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+CollectResistorJoinsEnd,1803,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+CheckFreeEnd,1813,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+RecalcResistorJoins,1820,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DrawResistorJoins,1831,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DeleteResistorJoins,1837,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+GetResistorEnd,1853,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindResistorEnd,1872,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DragResistor,1914,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+DrawPoint,1954,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DragPoint,1959,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+ReleasePoint,1993,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+RotateResistor,2009,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SwapJoin,2019,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SnapToGridResistor,2026,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SnapToGridPoint,2037,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+SnapToGrid,2047,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+MarkGrid,2060,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+UnMarkGrid,2064,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+MarkGrid2,2068,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+CheckGrid,2089,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+CheckGrid2,2093,retained behavior,circuit editing,frontend/App.tsx; frontend/geometry.ts,frontend/geometry.test.ts; e2e/workflows.spec.ts
+CollectLoops,2112,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+AddResult,2152,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ShowLoops,2158,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ProcessLooseEnd,2171,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+CheckElement,2180,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+FindResSrcLoop,2190,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+IsLoopIsolated1,2200,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+IsLoopIsolated2,2217,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+IsLoopIsolated,2233,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ValNoSrcLoop,2238,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+MarkErrorLoop,2247,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ValSrcLoop,2258,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ValidateLoops,2272,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+ValSingleResistor,2291,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+GetEndLabel,2304,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+GetLabel,2313,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+AnalyseCircuit,2319,retained behavior,circuit topology,"backend/domain.py:nets,circuit_issues",tests/test_domain.py
+DrawLooseEnd,2368,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawLooseEndMark,2373,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ClearErrors,2378,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ShowErrors,2384,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+MarkError,2392,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWRes,2397,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+FindAVOWRes,2419,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+ResetAVOWRes,2427,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+DrawAVOWResValues,2447,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWResValue,2455,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWVoltValues,2462,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWVoltValue,2470,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWAmpValues,2478,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWAmpValue,2486,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWWattValues,2494,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWWattValue,2502,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWResETC,2510,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOW,2518,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWAxes,2540,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawBoundary,2548,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawRtTriangle,2569,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawUpTriangle,2578,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ClearBoundaries,2586,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWVoltage,2590,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawCctVoltage,2598,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawAVOWCurrent,2604,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawCctCurrent,2610,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+FindAVOWVoltage,2615,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindAVOWCurrent,2620,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+EditAVOWVoltage,2625,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+EditAVOWCurrent,2655,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+RescaleAVOW,2685,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+DragAVOWRes,2701,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FitAVOWResGeneral,2722,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FitConstantDimension,2739,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FitConstantArea,2754,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+SnapToGridAVOW,2780,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+SnapToGridAVOWhw,2795,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+SelectAVOW,2804,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+DeSelectAVOW,2836,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindAVOWSelection,2841,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+DrawSqMark,2885,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawRdMark,2888,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawLargerRdMark,2892,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawFillRdMark,2896,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawSelectedAVOW,2901,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DragAVOWSelection,2906,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+RestrictStretchAVOW,3013,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FitAVOWRes,3039,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+RescaleAVOWRes,3138,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+RescaleAVOWPwr,3145,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindAVOWResValue,3152,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindAVOWVoltValue,3162,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindAVOWAmpValue,3172,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+FindAVOWWattValue,3183,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+EditAVOWResValue,3194,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+EditAVOWVoltValue,3216,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+EditAVOWAmpValue,3235,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+EditAVOWWattValue,3254,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+SetAVOWResValue,3274,retained behavior,AVOW geometry,"frontend/geometry.ts:fitBox,scaleDiagram; frontend/App.tsx:AvowEditor",frontend/geometry.test.ts; e2e/workflows.spec.ts
+GenerateAVOWGrid,3335,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+DrawGridDivisions,3371,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+MarkSpace,3391,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+CouldAVOWConnectTo,3394,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+ScanGridNotEqLines,3428,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+FindHorizConnExtent,3439,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+VerifyConnections,3445,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+CompareNetWithGrid,3493,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+CompareGridWithNet,3509,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+CheckTextAnswer,3542,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+AnalyseAVOW,3561,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+DrawClippedAVOW,3669,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+CompareResistors,3693,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+CompareResistorValues,3714,retained behavior,consistency analysis,"backend/domain.py:grid,avow_neighbours,analyze",tests/test_domain.py
+NewAVOW,3735,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+LoadAVOW,3746,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+SaveAVOW,3772,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+WriteAVOW,3788,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+ReadAVOW,3802,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+WriteAVOWRes,3830,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+ReadAVOWRes,3846,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+AddToOrdered,3874,replaced runtime operation,native data utilities,"Python lists, dictionaries, sets, sorting; backend/domain.py",tests/test_domain.py
+FindInArray,3889,replaced runtime operation,native data utilities,"Python lists, dictionaries, sets, sorting; backend/domain.py",tests/test_domain.py
+Clear2DArray,3895,replaced runtime operation,native data utilities,"Python lists, dictionaries, sets, sorting; backend/domain.py",tests/test_domain.py
+Fill2DArray,3898,replaced runtime operation,native data utilities,"Python lists, dictionaries, sets, sorting; backend/domain.py",tests/test_domain.py
+Show2DArray,3905,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+ShowArray,3914,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+ToggleTextVisibility,3921,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+PutText,3949,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+PutText2,3957,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+Error,3966,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+EditNumber,3972,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+EditText,4000,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+EditFlags,4026,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+Query,4085,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+RecoverBackground,4121,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawSpecialSymbol,4142,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawSkipArrow,4176,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawFileIcon,4180,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawLargeCross,4190,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ForceUpper,4195,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+GetResponse,4200,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawButton,4215,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ButtonPressed,4223,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+SetUpIconButtons,4227,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+MakeIconButton,4244,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawIconButtons,4255,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DecodeIconButton,4282,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+HighlightIconButton2,4289,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+HighlightIconButton,4296,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+ProcessIconButtonPress,4304,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DoIconButtonPress,4314,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+QuerySaveTutorial,4336,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+NewTutorial,4350,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+NewTutorial2,4353,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+LoadTutorial,4365,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+SaveTutorial,4396,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+ReadTutorial,4416,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+WriteTutorial,4449,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+NewTutorialElement,4464,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+MoveTutorialElement,4479,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+DeleteTutorialElement,4515,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+SetUpTutorial,4539,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+DrawTutorial,4544,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+HideTutorial,4557,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+AddTutorial,4565,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+DeleteTutorial,4588,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+BinaryFlags,4603,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+UpdateTutorialText,4612,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+DoesFileExist,4635,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+RemoveFile,4642,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+EditLabel,4649,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+FlagButtonPressed,4707,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+GetExtraText,4734,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+SetTutorial,4759,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+ChangeTutorial,4800,retained behavior,tutorial authoring,"frontend/App.tsx; backend/models.py:Exercise,Tutorial",e2e/workflows.spec.ts
+WriteSelectedTutorial,4815,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+ReadSelectedTutorial,4860,retained behavior,legacy conversion and persistence,backend/legacy.py; backend/storage.py; backend/app.py; frontend/App.tsx,tests/test_legacy.py; tests/test_api.py
+EmptyCircuit,4894,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+EmptyAVOW,4902,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+SkipTutorialElement,4910,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+RunTutorial,4924,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+NoTutorialRunning,4946,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+StartTutorialElement,4952,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+NextTutorialElement,4969,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+NextHint,5000,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+ShowHint,5024,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+ShowScore,5029,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+SummaryScreen,5037,retained behavior,tutorial execution,backend/tutorial.py; frontend/App.tsx,tests/test_tutorial.py; e2e/workflows.spec.ts
+filecheck,5103,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+debug,5118,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+debugm,5121,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+OpenSave,5124,obsolete,obsolete diagnostic/runtime operation,"Removed cT debugging, empty units, sample file probe and platform dialogs",Not a retained user feature
+DrawLogo,5136,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawA,5143,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawV,5148,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawO,5152,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts
+DrawW,5166,replaced runtime operation,rendering and controls,frontend/App.tsx; frontend/styles.css,e2e/workflows.spec.ts

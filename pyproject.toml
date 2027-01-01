@@ -1,0 +1,17 @@
+[project]
+name = "avow-web"
+version = "1.0.0"
+description = "A standalone web implementation of AVOW Tutor"
+requires-python = ">=3.14,<3.15"
+dependencies = ["fastapi>=0.118.3,<1", "pydantic>=2.12,<3", "uvicorn>=0.38,<1", "python-multipart>=0.0.20", "httpx>=0.28,<1"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=6",
+    "ruff>=0.17.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
