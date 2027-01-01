@@ -1,9 +1,9 @@
 from __future__ import annotations
 
-from typing import Literal
+from typing import Annotated, Literal
 from uuid import uuid4
 
-from pydantic import BaseModel, Field, ConfigDict, model_validator
+from pydantic import BaseModel, Field, ConfigDict, field_validator, model_validator
 
 WIDTH, HEIGHT = 354.0, 224.0
 SOURCE = "source"
@@ -19,7 +19,7 @@ class Model(BaseModel):
 
 class Component(Model):
     id: str = Field(pattern=r"^R[1-9]$")
-    label: str
+    label: str = Field(min_length=1, max_length=16)
     kind: Literal["resistor", "variable", "diode"] = "resistor"
     resistance: float | None = Field(default=None, ge=0.01, le=50)
     x: int = Field(ge=0, le=8)
@@ -28,18 +28,18 @@ class Component(Model):
 
 
 class Junction(Model):
-    id: str
+    id: str = Field(min_length=1, max_length=128)
     x: int = Field(ge=0, le=8)
     y: int = Field(ge=0, le=10)
 
 
 class Terminal(Model):
-    component: str
+    component: str = Field(min_length=1, max_length=128)
     end: Literal[1, 2] = 1
 
 
 class Wire(Model):
-    id: str = Field(default_factory=uid)
+    id: str = Field(default_factory=uid, min_length=1, max_length=128)
     a: Terminal
     b: Terminal
 
@@ -90,7 +90,7 @@ class Constraint(Model):
 
 class AvowBox(Model):
     component: str = Field(pattern=r"^R[1-9]$")
-    label: str | None = None
+    label: str | None = Field(default=None, max_length=16)
     x: float = Field(ge=0, le=WIDTH)
     y: float = Field(ge=0, le=HEIGHT)
     width: float = Field(gt=0, le=WIDTH)
@@ -127,11 +127,17 @@ class Checks(Model):
 
 
 class Exercise(Model):
-    id: str = Field(default_factory=uid)
-    label: str = "New exercise"
-    question: str = "Build an AVOW diagram that matches this circuit."
-    hints: list[str] = Field(default_factory=list)
-    answers: list[str] = Field(default_factory=list)
+    id: str = Field(default_factory=uid, min_length=1, max_length=128)
+    label: str = Field(default="New exercise", max_length=120)
+    question: str = Field(
+        default="Build an AVOW diagram that matches this circuit.", max_length=2000
+    )
+    hints: list[Annotated[str, Field(max_length=500)]] = Field(
+        default_factory=list, max_length=20
+    )
+    answers: list[Annotated[str, Field(max_length=100)]] = Field(
+        default_factory=list, max_length=20
+    )
     checks: Checks = Field(default_factory=Checks)
     feedback: dict[str, str] = Field(default_factory=dict)
     modify_circuit: bool = True
@@ -147,10 +153,20 @@ class Exercise(Model):
     no_cct: bool = False
     no_avow: bool = False
 
+    @field_validator("feedback")
+    @classmethod
+    def check_feedback(cls, value: dict[str, str]):
+        if len(value) > 8:
+            raise ValueError("Too many feedback entries")
+        for k, v in value.items():
+            if len(k) > 32 or len(v) > 1000:
+                raise ValueError("Feedback entry exceeds length limit")
+        return value
+
 
 class Tutorial(Model):
-    title: str = "My tutorial"
-    description: str = ""
+    title: str = Field(default="My tutorial", max_length=200)
+    description: str = Field(default="", max_length=2000)
     exercises: list[Exercise] = Field(default_factory=list, max_length=30)
 
     @model_validator(mode="after")
@@ -172,8 +188,8 @@ class DisplaySettings(Model):
 
 class Project(Model):
     schema_version: Literal[1] = 1
-    id: str = Field(default_factory=uid)
-    name: str = "Untitled exploration"
+    id: str = Field(default_factory=uid, min_length=1, max_length=128)
+    name: str = Field(default="Untitled exploration", max_length=200)
     revision: int = Field(default=0, ge=0)
     circuit: Circuit = Field(default_factory=Circuit)
     avow: AvowDiagram = Field(default_factory=AvowDiagram)
@@ -210,13 +226,15 @@ class AnalysisRequest(Model):
     circuit: Circuit
     avow: AvowDiagram
     checks: Checks = Field(default_factory=Checks)
-    answer: str = ""
-    answers: list[str] = Field(default_factory=list)
+    answer: str = Field(default="", max_length=200)
+    answers: list[Annotated[str, Field(max_length=100)]] = Field(
+        default_factory=list, max_length=20
+    )
 
 
 class ExerciseResult(Model):
-    exercise_id: str
-    label: str
+    exercise_id: str = Field(max_length=128)
+    label: str = Field(max_length=120)
     score: int
     hints: int
     seconds: float
@@ -224,8 +242,8 @@ class ExerciseResult(Model):
 
 
 class TutorialRun(Model):
-    id: str = Field(default_factory=uid)
-    project_id: str
+    id: str = Field(default_factory=uid, min_length=1, max_length=128)
+    project_id: str = Field(min_length=1, max_length=128)
     tutorial: Tutorial
     index: int = 0
     score: int = 10
@@ -252,5 +270,5 @@ class RunEvent(Model):
     expected_revision: int
     circuit: Circuit | None = None
     avow: AvowDiagram | None = None
-    answer: str = ""
+    answer: str = Field(default="", max_length=200)
     revision: int = 0

@@ -6,7 +6,7 @@ Verified locally on 12 October 2026 with the project-local standard CPython **3.
 |---|---|
 | Python version, `.venv` prefix, interpreter location and isolation | Passed |
 | Locked setup (`scripts/setup.sh`, `uv.lock`, `npm ci`) | Passed |
-| pytest | **63 passed** |
+| pytest | **66 passed** |
 | Vitest | **26 passed** |
 | Playwright with installed Chrome | **12 workflows passed** |
 | OpenAPI contract generation and strict TypeScript compilation | Passed |

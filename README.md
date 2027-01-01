@@ -48,6 +48,17 @@ Educational errors, including incomplete rectangles, unknown resistance and inco
 
 Local data lives in `.data/avow.sqlite`. Copy that file while the server is stopped to back up all projects and tutorial runs. Browser drafts live in localStorage for this localhost origin. `AVOW_DB` may select another SQLite path.
 
+## Public VPS deployment
+
+For public hosting behind Nginx without user accounts, set `AVOW_PUBLIC_MODE=1`. In public mode:
+
+- Each browser receives an `HttpOnly; SameSite=Lax; Secure` session cookie (`avow_session`) isolating its saved projects and tutorial runs in SQLite.
+- Public `/docs`, `/redoc`, and `/openapi.json` endpoints are disabled.
+- Defaults cap storage and uploads (`AVOW_MAX_PROJECTS_PER_OWNER=20`, `AVOW_MAX_RUNS_PER_OWNER=50`, `AVOW_MAX_TOTAL_PROJECTS=5000`, `AVOW_MAX_TOTAL_RUNS=10000`, `AVOW_TTL_DAYS=30`, `AVOW_MAX_IMPORT_BYTES=5000000`). Set `AVOW_SECURE_COOKIE=0` only when testing public mode over plain HTTP.
+- Built frontend assets and API requests use relative URLs (`./assets/...`, `./api/v1/...`), so the same build works both at `/` and under a reverse-proxied subpath like `/AVOW/` (set `AVOW_BASE_PATH=/AVOW` to scope the session cookie to that subpath).
+
+See [deploy/avow.service](deploy/avow.service) and [deploy/nginx.conf](deploy/nginx.conf) for ready-to-adapt `systemd` and Nginx templates. Keep Uvicorn bound to `127.0.0.1:9443` with `--workers 1` behind TLS.
+
 ## Development and verification
 
 ```bash

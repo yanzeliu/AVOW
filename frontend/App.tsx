@@ -28,7 +28,7 @@ import {
   X,
   Zap,
 } from "lucide-react";
-import { api, download, unavailable } from "./api";
+import { api, apiUrl, download, readError, unavailable } from "./api";
 import {
   addComponent,
   axisGrid,
@@ -1833,15 +1833,13 @@ export default function App() {
       return;
     }
     try {
-      const response = await fetch(`/api/v1/export/${format}`, {
+      const response = await fetch(apiUrl(`/export/${format}`), {
         method: "POST",
+        credentials: "same-origin",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(snapshot),
       });
-      if (!response.ok) {
-        const error = await response.json();
-        throw new Error(error.detail);
-      }
+      if (!response.ok) throw new Error(await readError(response));
       download(
         await response.blob(),
         format === "legacy" ? "avow-tutorial.zip" : `exploration.${format}`,
@@ -1861,9 +1859,13 @@ export default function App() {
     Array.from(list).forEach((f) => body.append("files", f));
     body.append("base", JSON.stringify(project));
     try {
-      const response = await fetch("/api/v1/import", { method: "POST", body });
+      const response = await fetch(apiUrl("/import"), {
+        method: "POST",
+        credentials: "same-origin",
+        body,
+      });
+      if (!response.ok) throw new Error(await readError(response));
       const data = await response.json();
-      if (!response.ok) throw new Error(data.detail);
       const next = data as Project;
       setProject({
         ...next,

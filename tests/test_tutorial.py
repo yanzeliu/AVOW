@@ -106,8 +106,37 @@ def test_future_database_schema_is_not_silently_downgraded(tmp_path):
 
     path = tmp_path / "future.sqlite"
     with sqlite3.connect(path) as db:
-        db.execute("PRAGMA user_version=2")
+        db.execute("PRAGMA user_version=3")
     with pytest.raises(RuntimeError, match="schema version"):
         Store(path)
+    with sqlite3.connect(path) as db:
+        assert db.execute("PRAGMA user_version").fetchone()[0] == 3
+
+
+def test_v1_database_migrates_cleanly_to_v2(tmp_path):
+    import sqlite3
+
+    path = tmp_path / "v1.sqlite"
+    p = starter_project()
+    p.name = "Legacy local project"
+    r = start_run(RunStart(project=p), now=123.0)
+    with sqlite3.connect(path) as db:
+        db.executescript(
+            "CREATE TABLE projects (id TEXT PRIMARY KEY, document TEXT NOT NULL, updated REAL NOT NULL);"
+            "CREATE TABLE runs (id TEXT PRIMARY KEY, document TEXT NOT NULL, updated REAL NOT NULL);"
+            "PRAGMA user_version=1;"
+        )
+        db.execute(
+            "INSERT INTO projects VALUES (?,?,?)",
+            (p.id, p.model_dump_json(), 100.0),
+        )
+        db.execute(
+            "INSERT INTO runs VALUES (?,?,?)",
+            (r.id, r.model_dump_json(), 101.0),
+        )
+    store = Store(path)
+    assert store.projects() == [{"id": p.id, "name": "Legacy local project", "updated": 100.0}]
+    assert store.get("projects", p.id) == p
+    assert store.get("runs", r.id) == r
     with sqlite3.connect(path) as db:
         assert db.execute("PRAGMA user_version").fetchone()[0] == 2

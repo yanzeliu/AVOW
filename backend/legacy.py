@@ -412,18 +412,19 @@ def export_bundle(project):
     return stream.getvalue()
 
 
-def import_files(uploads, project=None):
+def import_files(uploads, project=None, max_bytes=20_000_000):
     files = {}
+    limit_mb = f"{max_bytes / 1_000_000:g} MB"
     for filename, data in uploads:
-        if len(data) > 20_000_000:
-            raise ValueError("Import is limited to 20 MB")
+        if len(data) > max_bytes:
+            raise ValueError(f"Import is limited to {limit_mb}")
         if filename.lower().endswith(".zip"):
             with zipfile.ZipFile(io.BytesIO(data)) as z:
                 if (
-                    sum(i.file_size for i in z.infolist()) > 20_000_000
+                    sum(i.file_size for i in z.infolist()) > max_bytes
                     or len(z.infolist()) > 150
                 ):
-                    raise ValueError("Legacy bundle is too large")
+                    raise ValueError(f"Legacy bundle is too large (limit {limit_mb})")
                 for info in z.infolist():
                     if info.is_dir():
                         continue
